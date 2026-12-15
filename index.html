@@ -1,47 +1,11 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#07130f" />
-    <meta name="description" content="BESO FC - browser-based 3D football game." />
-    <title>BESO FC | 3D Football</title>
-  </head>
-  <body>
-    <div id="app">
-      <header class="topbar">
-        <a class="brand" href="#" aria-label="BESO FC home"><span class="brand-mark">B</span><span>BESO <b>FC</b></span></a>
-        <div class="top-status"><span class="live-dot"></span> PLAYABLE DEVELOPMENT BUILD <span class="version">0.2.0</span></div>
-      </header>
-      <main class="game-shell">
-        <section class="game-heading">
-          <div><p class="eyebrow">THE PITCH IS YOURS</p><h1>BESO <span>FC</span></h1><p class="subtitle">Take control. Move your player. Own the pitch.</p></div>
-          <div class="phase-pill"><span></span> PHASE 02 · PLAYER CONTROL</div>
-        </section>
-        <section class="viewport-wrap" aria-label="3D football pitch">
-          <div id="game-view"></div>
-          <div class="view-label"><span class="live-dot"></span> 3D TRAINING GROUND</div>
-          <div class="view-help">DRAG TO ORBIT · SCROLL TO ZOOM</div>
-          <div class="match-hud">
-            <div class="team-score"><span class="team-name">BESO FC</span><strong id="home-score">0</strong><span class="score-divider">:</span><strong id="away-score">0</strong><span class="team-name away-name">RIVALS</span></div>
-            <div class="match-clock" id="match-clock">00:00</div>
-          </div>
-          <div class="player-indicator" id="player-indicator">PLAYER 10 <span>● CONTROLLED</span></div>
-          <div class="loading" id="loading">BUILDING THE PITCH<span>...</span></div>
-          <div class="toast" id="toast" aria-live="polite">WASD / ARROWS TO MOVE · SHIFT TO SPRINT · TAB TO SWITCH</div>
-        </section>
-        <section class="bottom-panel">
-          <div><span class="panel-label">CURRENT BUILD</span><strong>Player Movement & Controller Input</strong><p>Keyboard and gamepad support are active. Passing and shooting are coming in the next phase.</p></div>
-          <div class="legend"><span><i class="home-dot"></i> HOME</span><span><i class="away-dot"></i> AWAY</span><span><i class="ball-dot"></i> BALL</span></div>
-        </section>
-        <section class="controls-panel">
-          <div><b>KEYBOARD</b><span>W A S D / ARROWS · MOVE</span><span>SHIFT · SPRINT</span><span>TAB · SWITCH PLAYER</span><span>V · RESET CAMERA</span></div>
-          <div><b>GAMEPAD</b><span>LEFT STICK · MOVE</span><span>RB / R1 · SWITCH PLAYER</span><span>CONNECT A CONTROLLER ANYTIME</span></div>
-          <div class="input-status" id="input-status">KEYBOARD READY · SEARCHING FOR CONTROLLER</div>
-        </section>
-      </main>
-      <footer>© 2026 BESO FC <span>INDEPENDENT FOOTBALL GAME PROJECT</span></footer>
-    </div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#07130f"/><meta name="description" content="BESO FC 3D football game"/><title>BESO FC | 3D Football</title></head>
+<body><div id="app">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">B</span><span>BESO <b>FC</b></span></a><div class="top-status"><span class="live-dot"></span> CONTROL REPAIR BUILD <span class="version">0.2.1</span></div></header>
+<main class="game-shell"><section class="game-heading"><div><p class="eyebrow">THE PITCH IS YOURS</p><h1>BESO <span>FC</span></h1><p class="subtitle">Click the pitch, then move your player.</p></div><div class="phase-pill"><span></span> PHASE 02 · INPUT REPAIR</div></section>
+<section class="viewport-wrap" aria-label="3D football pitch"><div id="game-view"></div><div class="view-label"><span class="live-dot"></span> 3D TRAINING GROUND</div><div class="view-help">DRAG TO ORBIT · SCROLL TO ZOOM</div>
+<div class="match-hud"><div class="team-score"><span class="team-name">BESO FC</span><strong>0</strong><span class="score-divider">:</span><strong>0</strong><span class="team-name away-name">RIVALS</span></div><div class="match-clock">TRAINING</div></div>
+<div class="player-indicator" id="player-indicator">PLAYER 10 · CONTROLLED</div><div class="loading" id="loading">BUILDING THE PITCH...</div><div class="toast" id="toast">WASD / ARROWS TO MOVE · SHIFT TO SPRINT · TAB TO SWITCH</div></section>
+<section class="bottom-panel"><div><span class="panel-label">CURRENT BUILD</span><strong>Player movement and controller detection repair</strong><p>The camera now follows the selected player. This phase tests movement only; passing and shooting are not added yet.</p></div><div class="legend"><span><i class="home-dot"></i> HOME</span><span><i class="away-dot"></i> AWAY</span></div></section>
+<section class="controls-panel"><div><b>KEYBOARD</b><span>W A S D / ARROWS · MOVE</span><span>SHIFT · SPRINT</span><span>TAB · SWITCH PLAYER</span><span>V · RESET CAMERA</span></div><div><b>GAMEPAD · STANDARD MAPPING</b><span>LEFT STICK · MOVE</span><span>LB / L1 OR RB / R1 · SWITCH PLAYER</span><span>RT / R2 · SPRINT</span><span>Click the pitch, then press any controller button to wake detection.</span></div><div class="input-status" id="input-status">NO CONTROLLER · KEYBOARD READY</div></section></main>
+<footer>© 2026 BESO FC <span>INDEPENDENT FOOTBALL GAME PROJECT</span></footer></div><script type="module" src="/src/main.js"></script></body></html>
